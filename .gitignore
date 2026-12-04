@@ -1,0 +1,27 @@
+# Rust build output
+/target/
+**/*.rs.bk
+
+# Local configuration and sensitive material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.seed
+*.state
+*.srl
+*.core
+*.dmp
+*.log
+/root-ca.der
+*.crt.der
+*.csr.der
+
+# Generated PKI and local deployment material
+/pki/
+/certs/
+/private/
+/secrets/

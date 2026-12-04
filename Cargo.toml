@@ -1,0 +1,29 @@
+﻿[package]
+name = "stateful-offset-protocol"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.88"
+description = "A stateful forward-secure offset protocol prototype with authenticated post-quantum remote setup"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+aes-gcm = "0.10.3"
+getrandom = "0.2.15"
+hkdf = "0.12.4"
+rustls = { version = "=0.23.47", default-features = false, features = ["aws_lc_rs", "std", "prefer-post-quantum"] }
+rustls-pemfile = "2.2.0"
+sha2 = "0.10.8"
+thiserror = "1.0.69"
+x509-parser = "0.17.0"
+zeroize = "=1.8.1"
+
+[[example]]
+name = "round_trip"
+path = "examples/round_trip.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+overflow-checks = true
+

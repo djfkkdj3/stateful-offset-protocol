@@ -1,0 +1,10 @@
+# Normalize text files across Windows, macOS, and Linux.
+* text=auto eol=lf
+
+# Keep binary fixtures and assets byte-for-byte.
+*.der binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
